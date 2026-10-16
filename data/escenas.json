@@ -1186,16 +1186,9 @@
     ],
     "rangoLibro": "Entre la tensión con sus hermanos y la lectura de la nota de Atenea.",
     "fragmentoBase": "El clip revela el don de Teles, conecta la profecía con el presente y conduce a Gabriel hacia la espada y el escudo.",
-    "lectura": [
-      "La esfera tocó el pecho de Gabriel y el presente se abrió como una herida.",
-      "Recordó a Teles en la playa, sentada junto a él, decidiendo mostrarle un poder que jamás había compartido con nadie. Llamó a un pez antiguo, una criatura del océano capaz de rozar la tierra, y al tomarlo entre sus manos la luz le concedió piernas.",
-      "El pequeño ser caminó sobre la arena, volvió con un violín y tocó una canción imposible. Por un instante, Gabriel y Teles miraron fascinados aquello que su don podía regalar al mundo.",
-      "Entonces llegó el flash: Teles encadenada a una piedra, su madre prisionera en otra roca, el mundo ardiendo en caos, y un ángel cayendo desde el Cielo para abrirse paso entre tritones hasta cortar sus cadenas.",
-      "Otro destello lo devolvió al presente. Teles miró hacia él como si atravesara la memoria y pronunció una sola palabra:",
-      "—Ayúdame.",
-      "Gabriel parpadeó varias veces. Volvió a la playa con sus hermanos, caminó unos pasos y levantó la nota de Atenea. A su lado brillaban el escudo y la espada."
-    ],
-    "grupo": "Línea principal"
+    "lectura": [],
+    "grupo": "Línea principal",
+    "lecturaEstado": "bloqueada"
   },
   {
     "id": "prueba-escudo-espada-oceano",
@@ -1217,14 +1210,9 @@
     ],
     "rangoLibro": "Después de la nota de Atenea y antes de que la batalla cambie de escenario.",
     "fragmentoBase": "El clip muestra la preparación final: Rafael parte, Haniel prueba el escudo, Gabriel destruye la roca y llama al delfín.",
-    "lectura": [
-      "Rafael recibió la orden de preparar a los ángeles de plata y desapareció de la playa.",
-      "Haniel y Gabriel quedaron frente al mar. La lanza divina de Haniel descendió desde el Cielo. Gabriel intentó invocar su espada, pero nada respondió.",
-      "Entonces la nota de Atenea se volvió más que advertencia: era una alternativa. Gabriel tomó el escudo y Haniel lo embistió con su lanza. El impacto confirmó lo imposible: el escudo resistía.",
-      "Luego Gabriel blandió la espada contra una roca enorme que emergía del mar. La piedra se quebró bajo el golpe. Haniel asintió. Ya estaban listos.",
-      "Gabriel silbó hacia el océano. El delfín apareció. Ambos entraron al agua, sabiendo que la batalla acababa de cambiar de escenario."
-    ],
-    "grupo": "Línea principal"
+    "lectura": [],
+    "grupo": "Línea principal",
+    "lecturaEstado": "bloqueada"
   },
   {
     "id": "grito-almas-oceano",
@@ -1245,13 +1233,8 @@
     ],
     "rangoLibro": "Desde el ingreso de Gabriel y Haniel al océano hasta el vórtice de fuego, antes de la aparición de Hades.",
     "fragmentoBase": "El clip muestra el primer choque real bajo las aguas: la horda del océano, el golpe sobre el escudo, la caída momentánea de Haniel y la respuesta de Gabriel con fuego imposible en medio del mar.",
-    "lectura": [
-      "El delfín abrió el camino hacia las profundidades y los dos ángeles lo siguieron sin volver la vista atrás.",
-      "Entonces la amenaza apareció: una primera horda del océano descendió sobre ellos con armas y cuerpos nacidos para la guerra bajo las aguas.",
-      "La lanza encontró el escudo. Haniel resistió, cayó de rodillas por un instante y comprendió que aquello no se detendría.",
-      "Gabriel respondió con la espada de Ares. Allí donde el mar no debía arder, el fuego giró como un tornado y abrió un respiro imposible entre las profundidades.",
-      "Cuando los dos hermanos volvieron a quedar uno junto al otro, una nueva oleada ya se aproximaba desde la oscuridad."
-    ],
-    "grupo": "Línea principal"
+    "lectura": [],
+    "grupo": "Línea principal",
+    "lecturaEstado": "bloqueada"
   }
 ]

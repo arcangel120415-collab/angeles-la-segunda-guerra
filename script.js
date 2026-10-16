@@ -304,8 +304,8 @@ const FALLBACK_ESCENAS = [
     "capitulo": "Capítulo II",
     "descripcion": "Gabriel toma a Teles entre sus brazos y convierte su sueño de la luna en una transgresión celestial.",
     "texto": "Gabriel toma a Teles entre sus brazos y convierte su sueño de la luna en una transgresión celestial.",
-    "video": "https://www.youtube.com/watch?v=a59-Y3PHcCU",
-    "thumbnail": "https://i.ytimg.com/vi/a59-Y3PHcCU/maxresdefault.jpg",
+    "video": "https://youtube.com/shorts/2jshDv-ijVk?feature=share",
+    "thumbnail": "https://i.ytimg.com/vi/2jshDv-ijVk/maxresdefault.jpg",
     "personajes": [
       "Gabriel",
       "Teles",
@@ -354,8 +354,8 @@ const FALLBACK_ESCENAS = [
     "capitulo": "Capítulo II",
     "descripcion": "En el Faro, Teles comprende lo imposible; al regresar a la Tierra revela que está prometida al Dios del Mar.",
     "texto": "En el Faro, Teles comprende lo imposible; al regresar a la Tierra revela que está prometida al Dios del Mar.",
-    "video": "https://www.youtube.com/watch?v=ZHQR_gaHo0U",
-    "thumbnail": "https://i.ytimg.com/vi/ZHQR_gaHo0U/maxresdefault.jpg",
+    "video": "https://youtube.com/shorts/S8S90iXOdl8?si=qL2zZbUH1D56mvzd",
+    "thumbnail": "https://i.ytimg.com/vi/S8S90iXOdl8/maxresdefault.jpg",
     "personajes": [
       "Gabriel",
       "Teles",
@@ -555,8 +555,8 @@ const FALLBACK_ESCENAS = [
     "capitulo": "Capítulo III",
     "descripcion": "Poseidón separa a Teles de Gabriel; los tritones la arrastran al océano y la esfera termina llevando a Gabriel la verdad que necesita.",
     "texto": "Poseidón separa a Teles de Gabriel; los tritones la arrastran al océano y la esfera termina llevando a Gabriel la verdad que necesita.",
-    "video": "https://www.youtube.com/watch?v=1_iuEdCAsOw",
-    "thumbnail": "https://i.ytimg.com/vi/1_iuEdCAsOw/maxresdefault.jpg",
+    "video": "https://youtube.com/shorts/FKam5J9-LCI?feature=share",
+    "thumbnail": "https://i.ytimg.com/vi/FKam5J9-LCI/maxresdefault.jpg",
     "personajes": [
       "Gabriel",
       "Teles",
@@ -804,6 +804,47 @@ const FALLBACK_ESCENAS = [
     "thumbnail": "https://i.ytimg.com/vi/A_IyHigbRLE/maxresdefault.jpg"
   },
   {
+    "id": "seiscientos-anos-despedida",
+    "tipo": "escena",
+    "clip": 27,
+    "storyOrder": 9.3,
+    "videoOrder": 27,
+    "titulo": "Subcapítulo 4.3 — 600 años de despedida",
+    "capitulo": "Capítulo IV",
+    "descripcion": "La Reina del Mar huye con las esferas tras sembrar el falso recuerdo en Poseidón; llega hasta Teles bebé y deja grabada una despedida que será comprendida siglos después.",
+    "texto": "Clip complementario del tramo final del recuerdo de la Reina del Mar. No reemplaza la lectura literal del libro.",
+    "video": "https://www.youtube.com/shorts/ItM1Prz-jps",
+    "thumbnail": "https://i.ytimg.com/vi/ItM1Prz-jps/hqdefault.jpg",
+    "personajes": [
+      "Madre de Teles",
+      "Poseidón",
+      "Tritones",
+      "Padre de Teles",
+      "Teles"
+    ],
+    "rangoLibro": "Capítulo IV: desde «Solo entonces… Huyó» hasta «Y el recuerdo terminó».",
+    "fragmentoBase": "El clip acompaña el tramo final de la memoria: la huida con las esferas, la llegada a la cueva y la despedida grabada para Teles.",
+    "lectura": [
+      "Solo entonces…",
+      "Huyó.",
+      "Nadó hasta aquí con una caja entre los brazos, avanzando a toda velocidad. Entró en la cueva como una ráfaga. Yo estaba despierto.",
+      "La vi pasar.",
+      "—¿A dónde vas? —alcancé a decir.",
+      "No se detuvo.",
+      "Solo me miró un instante.",
+      "Ese fue el último.",
+      "Descendió por el pasaje secreto del subsuelo y te dejó allí, protegida. Colocó la caja a tu lado. Dentro, las esferas. Sobre cada una, una nota con nuestros nombres.",
+      "Te besó la mejilla.",
+      "Luego tomó tu esfera. La apoyó en su frente… y te grabó el recuerdo.",
+      "Después llegó mi turno.",
+      "Y como si me estuviera mirando dijo:",
+      "—No le cuentes esto. Solo dile que su madre debe estar donde pertenece… por su bien.",
+      "Apoyó la esfera sobre su frente.",
+      "Y el recuerdo terminó."
+    ],
+    "grupo": "Línea principal"
+  },
+  {
     "id": "gabriel-puertas-cielo",
     "tipo": "escena",
     "clip": 10,
@@ -813,8 +854,8 @@ const FALLBACK_ESCENAS = [
     "capitulo": "Capítulo V",
     "descripcion": "Gabriel libera su luz y vuela hacia el Cielo para pedir intervención contra los Iluminados.",
     "texto": "Gabriel libera su luz y vuela hacia el Cielo para pedir intervención contra los Iluminados.",
-    "video": "https://www.youtube.com/watch?v=rFUV-F3uED0",
-    "thumbnail": "https://i.ytimg.com/vi/rFUV-F3uED0/maxresdefault.jpg",
+    "video": "https://www.youtube.com/shorts/l-qKpERxdZI",
+    "thumbnail": "https://i.ytimg.com/vi/l-qKpERxdZI/hqdefault.jpg",
     "personajes": [
       "Gabriel"
     ],
@@ -896,8 +937,8 @@ const FALLBACK_ESCENAS = [
     "capitulo": "Capítulo V",
     "descripcion": "Gabriel intenta entrar al Cielo; Rafael no puede abrir, Miguel aparece y corta su flujo divino.",
     "texto": "Gabriel intenta entrar al Cielo; Rafael no puede abrir, Miguel aparece y corta su flujo divino.",
-    "video": "https://www.youtube.com/watch?v=nT_TA1fgSR0",
-    "thumbnail": "https://i.ytimg.com/vi/nT_TA1fgSR0/maxresdefault.jpg",
+    "video": "https://www.youtube.com/shorts/bSYf71_V3Jg",
+    "thumbnail": "https://i.ytimg.com/vi/bSYf71_V3Jg/hqdefault.jpg",
     "personajes": [
       "Gabriel",
       "Rafael",
@@ -1148,16 +1189,9 @@ const FALLBACK_ESCENAS = [
     ],
     "rangoLibro": "Entre la tensión con sus hermanos y la lectura de la nota de Atenea.",
     "fragmentoBase": "El clip revela el don de Teles, conecta la profecía con el presente y conduce a Gabriel hacia la espada y el escudo.",
-    "lectura": [
-      "La esfera tocó el pecho de Gabriel y el presente se abrió como una herida.",
-      "Recordó a Teles en la playa, sentada junto a él, decidiendo mostrarle un poder que jamás había compartido con nadie. Llamó a un pez antiguo, una criatura del océano capaz de rozar la tierra, y al tomarlo entre sus manos la luz le concedió piernas.",
-      "El pequeño ser caminó sobre la arena, volvió con un violín y tocó una canción imposible. Por un instante, Gabriel y Teles miraron fascinados aquello que su don podía regalar al mundo.",
-      "Entonces llegó el flash: Teles encadenada a una piedra, su madre prisionera en otra roca, el mundo ardiendo en caos, y un ángel cayendo desde el Cielo para abrirse paso entre tritones hasta cortar sus cadenas.",
-      "Otro destello lo devolvió al presente. Teles miró hacia él como si atravesara la memoria y pronunció una sola palabra:",
-      "—Ayúdame.",
-      "Gabriel parpadeó varias veces. Volvió a la playa con sus hermanos, caminó unos pasos y levantó la nota de Atenea. A su lado brillaban el escudo y la espada."
-    ],
-    "grupo": "Línea principal"
+    "lectura": [],
+    "grupo": "Línea principal",
+    "lecturaEstado": "bloqueada"
   },
   {
     "id": "prueba-escudo-espada-oceano",
@@ -1179,14 +1213,32 @@ const FALLBACK_ESCENAS = [
     ],
     "rangoLibro": "Después de la nota de Atenea y antes de que la batalla cambie de escenario.",
     "fragmentoBase": "El clip muestra la preparación final: Rafael parte, Haniel prueba el escudo, Gabriel destruye la roca y llama al delfín.",
-    "lectura": [
-      "Rafael recibió la orden de preparar a los ángeles de plata y desapareció de la playa.",
-      "Haniel y Gabriel quedaron frente al mar. La lanza divina de Haniel descendió desde el Cielo. Gabriel intentó invocar su espada, pero nada respondió.",
-      "Entonces la nota de Atenea se volvió más que advertencia: era una alternativa. Gabriel tomó el escudo y Haniel lo embistió con su lanza. El impacto confirmó lo imposible: el escudo resistía.",
-      "Luego Gabriel blandió la espada contra una roca enorme que emergía del mar. La piedra se quebró bajo el golpe. Haniel asintió. Ya estaban listos.",
-      "Gabriel silbó hacia el océano. El delfín apareció. Ambos entraron al agua, sabiendo que la batalla acababa de cambiar de escenario."
+    "lectura": [],
+    "grupo": "Línea principal",
+    "lecturaEstado": "bloqueada"
+  },
+  {
+    "id": "grito-almas-oceano",
+    "tipo": "escena",
+    "clip": 29,
+    "storyOrder": 22.1,
+    "videoOrder": 29,
+    "titulo": "Subcapítulo 7.7 — El grito de las almas",
+    "capitulo": "Capítulo VII",
+    "descripcion": "Guiados por el delfín, Gabriel y Haniel se internan en el océano, enfrentan la primera horda y sobreviven al tornado de fuego antes de la irrupción de Hades.",
+    "texto": "Guiados por el delfín, Gabriel y Haniel se internan en el océano, enfrentan la primera horda y sobreviven al tornado de fuego antes de la irrupción de Hades.",
+    "video": "https://www.youtube.com/shorts/qc4FoQpNHRw",
+    "thumbnail": "https://i.ytimg.com/vi/qc4FoQpNHRw/hqdefault.jpg",
+    "personajes": [
+      "Gabriel",
+      "Haniel",
+      "Tritones"
     ],
-    "grupo": "Línea principal"
+    "rangoLibro": "Desde el ingreso de Gabriel y Haniel al océano hasta el vórtice de fuego, antes de la aparición de Hades.",
+    "fragmentoBase": "El clip muestra el primer choque real bajo las aguas: la horda del océano, el golpe sobre el escudo, la caída momentánea de Haniel y la respuesta de Gabriel con fuego imposible en medio del mar.",
+    "lectura": [],
+    "grupo": "Línea principal",
+    "lecturaEstado": "bloqueada"
   }
 ];
 
@@ -1536,6 +1588,108 @@ function lecturaHTML(parrafos=[]){
     return `<p>${safe}</p>`;
   }).join('');
 }
+// v42 - Cerraduras de lectura: las claves solo preparan el acceso.
+// Los textos literales de los clips bloqueados NO se incluyen en los datos hasta su liberación.
+// Este control es narrativo/local (GitHub Pages), no es una protección de acceso de servidor.
+const STORY_ACCESS_CODES = Object.freeze({
+  'recuerdo-teles-profecia-nota': 'ESFERA',
+  'prueba-escudo-espada-oceano': 'ARES',
+  'grito-almas-oceano': 'ALMAS'
+});
+const STORY_ACCESS_PREFIX = 'angeles_lectura_v42_';
+function storyAccessStored(id){
+  try { return localStorage.getItem(STORY_ACCESS_PREFIX + id) === 'validado'; }
+  catch (_error) { return false; }
+}
+function storeStoryAccess(id){
+  try { localStorage.setItem(STORY_ACCESS_PREFIX + id, 'validado'); }
+  catch (_error) { /* Funcionamiento sin persistencia cuando el navegador la bloquea. */ }
+}
+function normalizedStoryCode(value){
+  return String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toUpperCase().replace(/\s+/g, '');
+}
+function attrSafe(value){ return escapeHTML(value).replace(/"/g, '&quot;').replace(/'/g, '&#39;'); }
+function renderBlockedReading(e){
+  const id = attrSafe(e.id);
+  const alreadyValidated = storyAccessStored(e.id);
+  const stateText = alreadyValidated
+    ? 'Tu código ya fue validado en este navegador. La lectura íntegra aún no se ha publicado.'
+    : 'Este tramo del libro aún no fue liberado. El clip puede verse; el texto original permanece reservado.';
+  return `<div class="locked-reading" data-locked-reading="${id}">
+    <div class="locked-reading-ghost" aria-hidden="true">
+      <p>Más allá del último umbral, las palabras esperan entre sombras y estrellas.</p>
+      <p>Una página custodiada por el tiempo aguarda la llegada de su señal.</p>
+      <p>Las líneas veladas no son fragmentos del libro: son una inscripción ornamental.</p>
+      <p>El silencio de la noche cubre las palabras que todavía no han despertado.</p>
+    </div>
+    <div class="locked-reading-panel">
+      <span class="locked-reading-sigil" aria-hidden="true">✧</span>
+      <p class="locked-reading-kicker">Pasaje reservado</p>
+      <h4>Historia pendiente de desbloqueo</h4>
+      <p>${stateText}</p>
+      <p class="locked-reading-hint">Buscá la clave correspondiente a este tramo en los videos de nuestro canal.</p>
+      <button type="button" class="btn btn-ghost locked-reading-cta" data-reader-open aria-expanded="false" aria-controls="locked-form-${id}">Ingresar código</button>
+      <form id="locked-form-${id}" class="locked-reading-form" data-reader-form="${id}" hidden>
+        <label for="locked-input-${id}">Código del clip</label>
+        <div class="locked-reading-entry">
+          <input id="locked-input-${id}" name="code" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="40" required placeholder="Escribí el código" />
+          <button class="btn btn-primary" type="submit">Validar</button>
+        </div>
+      </form>
+      <p class="locked-reading-status" role="status" aria-live="polite" hidden></p>
+    </div>
+  </div>`;
+}
+function renderStoryReading(e){
+  if(e.lecturaEstado !== 'bloqueada') return `<div class="literal-text">${lecturaHTML(e.lectura || [])}</div>`;
+  // Solo se presenta lectura real tras publicar explícitamente los párrafos y validar la clave.
+  if(storyAccessStored(e.id) && Array.isArray(e.lectura) && e.lectura.length){
+    return `<div class="literal-text">${lecturaHTML(e.lectura)}</div>`;
+  }
+  return renderBlockedReading(e);
+}
+function setupLockedReading(){
+  document.addEventListener('click', (event) => {
+    const button = event.target.closest('[data-reader-open]');
+    if(!button) return;
+    const panel=button.closest('.locked-reading');
+    const form=panel && panel.querySelector('[data-reader-form]');
+    if(!form) return;
+    form.hidden=!form.hidden;
+    button.setAttribute('aria-expanded', String(!form.hidden));
+    if(!form.hidden) form.querySelector('input')?.focus();
+  });
+  document.addEventListener('submit', (event) => {
+    const form=event.target.closest('[data-reader-form]');
+    if(!form) return;
+    event.preventDefault();
+    const id=form.dataset.readerForm;
+    const code=normalizedStoryCode(form.querySelector('input')?.value);
+    const expected=STORY_ACCESS_CODES[id];
+    const panel=form.closest('.locked-reading');
+    const status=panel && panel.querySelector('.locked-reading-status');
+    if(!status) return;
+    status.hidden=false;
+    if(!expected || code !== expected){
+      status.classList.remove('is-valid');
+      status.textContent='Código no reconocido. Revisá el video de este tramo y volvé a intentarlo.';
+      return;
+    }
+    storeStoryAccess(id);
+    status.classList.add('is-valid');
+    status.textContent='Código correcto. El acceso quedó validado en este navegador. El texto literal se habilitará aquí cuando sea publicado.';
+    const scene=STORY_SCENES.find(x=>x.id===id);
+    // Funcionará en una futura liberación si se agregan los párrafos literales aprobados al JSON.
+    if(scene && Array.isArray(scene.lectura) && scene.lectura.length){
+      const card=panel.closest('.reading-card');
+      panel.outerHTML=renderStoryReading(scene);
+      if(card) card.querySelector('.literal-text')?.scrollIntoView({behavior:'smooth',block:'nearest'});
+    }
+  });
+}
+let STORY_SCENES=[];
+setupLockedReading();
+
 function sortStory(items){ return [...items].sort((a,b)=>(a.storyOrder ?? a.clip ?? 0) - (b.storyOrder ?? b.clip ?? 0)); }
 function sortVideos(items){ return [...items].sort((a,b)=>(a.videoOrder ?? a.clip ?? 0) - (b.videoOrder ?? b.clip ?? 0)); }
 function groupClass(e){
@@ -1600,6 +1754,7 @@ document.addEventListener('click', e => { const el = e.target.closest('[data-cha
 
 async function init(){
   const escenas = await loadJSON('data/escenas.json', FALLBACK_ESCENAS);
+  STORY_SCENES=escenas;
   const personajes = await loadJSON('data/personajes.json', FALLBACK_PERSONAJES);
   const escenasRoot = document.getElementById('escenas');
   const videoRoot = document.getElementById('videoGrid');
@@ -1610,7 +1765,7 @@ async function init(){
     <article id="lectura-${e.id}" class="scene-card reading-card${groupClass(e)}">
       <div class="scene-meta">${escapeHTML(e.capitulo || '')}</div>
       <h3>${escapeHTML(e.titulo || '')}</h3>
-      <div class="literal-text">${lecturaHTML(e.lectura || [])}</div>
+      ${renderStoryReading(e)}
       ${e.video ? `<div class="inline-video">
         <a class="inline-video-thumb" ${thumbStyle(e.thumbnail)} data-video="${e.video || ''}" aria-label="Reproducir ${escapeHTML(e.titulo || '')}"><span class="inline-video-play">▶</span></a>
         <div class="inline-video-copy"><strong>Escena visual vinculada</strong><div>${escapeHTML(e.descripcion || e.titulo || '')}</div></div>

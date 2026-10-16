@@ -74,3 +74,16 @@ El widget flotante registra interacciones simples en Google Analytics: like_hist
 - Corregido el bloque del Clip 26 "La Reina del Mar": la lectura vuelve a usar el texto literal del Capítulo IV del libro.
 - El clip queda como complemento visual y no reemplaza ni resume el texto.
 - Se retiraron dos líneas resumidas que habían quedado al final de "Subcapítulo 4.1".
+
+
+## v42 — Pasajes de lectura pendientes de desbloqueo
+
+- Mantiene visibles los clips de YouTube, sin cambiar sus URLs, orden, ID ni título.
+- Solo los clips **21, 22 y 29** pasan a `lecturaEstado: "bloqueada"` en `data/escenas.json`. Su `lectura` es una lista vacía: **no contiene el texto literal del libro**.
+- El texto difuminado de esos tres pasajes es exclusivamente **decorativo y ficticio**, creado en `script.js`. No contiene fragmentos auténticos del manuscrito.
+- Las claves iniciales de la experiencia son: Clip 21 `ESFERA`, Clip 22 `ARES`, Clip 29 `ALMAS`. Hay que incluirlas en los clips/comunicaciones de YouTube para que los lectores puedan encontrarlas. No se supone que ya estén en los videos.
+- Si un lector escribe una clave válida, el acceso se recuerda **solo en ese navegador** (`localStorage`). Por ahora recibe confirmación, pero no un texto literario, porque todavía no se ha liberado.
+- Liberación futura: insertar en el correspondiente bloque la `lectura` literal aprobada, conservar `lecturaEstado: "bloqueada"` para que la clave validada sea necesaria en la interfaz. **Atención:** una vez subido el texto a un archivo público de GitHub Pages, se podrá inspeccionar; esto es un mecanismo narrativo y no protección criptográfica.
+- El sistema heredado **“La puerta de la palabra”** con clave `PRIMERHIMNO` se mantiene **sin cambios**. Ya incluía en `script.js` un fragmento posterior del Capítulo IX (hasta la invocación de Hades). Debe decidirse en otra tarea si se conserva ese adelanto, se recorta o se migra; **no se alteró aquí para evitar romper un acceso previo**.
+- El clip 29 conserva el título interno **“Subcapítulo 7.7”**, aunque su contenido corresponde al **Capítulo IX** del manuscrito; corregir la numeración en una revisión narrativa autorizada.
+- No se tocaron apéndices, otras lecturas, personajes, historieta, Analytics, formulario, intro ni videos.
