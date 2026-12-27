@@ -903,6 +903,31 @@ const FALLBACK_ESCENAS = [
     "grupo": "Línea principal"
   },
   {
+    "id": "hades-llamada-averno",
+    "tipo": "expansion",
+    "clip": 30,
+    "storyOrder": 11.1,
+    "videoOrder": 11.1,
+    "titulo": "Expansión cinematográfica — La llamada a Hades",
+    "capitulo": "Capítulo V",
+    "descripcion": "El mensaje de Poseidón desciende hasta el reino de Hades, donde una presencia esperaba entre las sombras.",
+    "texto": "El mensaje de Poseidón desciende hasta el reino de Hades, donde una presencia esperaba entre las sombras.",
+    "video": "https://www.youtube.com/shorts/QB5v_yeDBUs",
+    "thumbnail": "https://i.ytimg.com/vi/QB5v_yeDBUs/hqdefault.jpg",
+    "personajes": [
+      "Hades",
+      "Poseidón"
+    ],
+    "rangoLibro": "Expansión cinematográfica del mensaje del Olimpo; no reproduce un pasaje literal del libro.",
+    "fragmentoBase": "La escena complementa la llamada que enlaza a los hermanos del Olimpo y presenta a Hades en su reino.",
+    "lectura": [
+      "EXPANSIÓN CINEMATOGRÁFICA",
+      "Hay lugares de la creación donde la luz no debería llegar. Y, sin embargo, aquella llamada descendió. Atravesó las profundidades hasta alcanzar un reino que ningún ángel visitaría por voluntad propia.",
+      "Allí, alguien ya estaba esperando. Hades. No parecía sorprendido por el mensaje de Poseidón. Como si aquella llamada solo confirmara algo que llevaba demasiado tiempo preparando."
+    ],
+    "grupo": "Línea principal"
+  },
+  {
     "id": "miguel-haniel-faro",
     "tipo": "escena",
     "clip": 12,
@@ -1434,7 +1459,8 @@ const FALLBACK_PERSONAJES = [
     "clips": [
       9,
       11,
-      23
+      23,
+      30
     ]
   },
   {
@@ -1467,13 +1493,16 @@ const FALLBACK_PERSONAJES = [
     "nombre": "Hades",
     "slug": "hades",
     "categoria": "Olimpo",
-    "tipo": "?",
-    "estado": "?",
-    "bloqueado": true,
-    "descripcion": "?",
-    "detalle": "?",
-    "primeraAparicion": "?",
-    "clips": []
+    "tipo": "Señor del inframundo",
+    "estado": "Revelado",
+    "imagen": "assets/personajes/hades.jpg",
+    "descripcion": "Soberano del inframundo, reservado y calculador.",
+    "detalle": "El mensaje de Poseidón alcanza su reino. Hades no parece sorprendido: la llamada confirma algo que llevaba tiempo preparando. Su presencia revela una fuerza que se mueve desde las sombras.",
+    "primeraAparicion": "La llamada a Hades",
+    "clips": [
+      20,
+      30
+    ]
   },
   {
     "nombre": "Afrodita",

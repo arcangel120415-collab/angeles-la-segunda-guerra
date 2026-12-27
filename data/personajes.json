@@ -192,7 +192,8 @@
     "clips": [
       9,
       11,
-      23
+      23,
+      30
     ]
   },
   {
@@ -225,13 +226,16 @@
     "nombre": "Hades",
     "slug": "hades",
     "categoria": "Olimpo",
-    "tipo": "?",
-    "estado": "?",
-    "bloqueado": true,
-    "descripcion": "?",
-    "detalle": "?",
-    "primeraAparicion": "?",
-    "clips": []
+    "tipo": "Señor del inframundo",
+    "estado": "Revelado",
+    "imagen": "assets/personajes/hades.jpg",
+    "descripcion": "Soberano del inframundo, reservado y calculador.",
+    "detalle": "El mensaje de Poseidón alcanza su reino. Hades no parece sorprendido: la llamada confirma algo que llevaba tiempo preparando. Su presencia revela una fuerza que se mueve desde las sombras.",
+    "primeraAparicion": "La llamada a Hades",
+    "clips": [
+      20,
+      30
+    ]
   },
   {
     "nombre": "Afrodita",
