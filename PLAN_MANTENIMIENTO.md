@@ -94,3 +94,11 @@ El widget flotante registra interacciones simples en Google Analytics: like_hist
 - Se reveló Hades con su retrato original aprobado por el autor, convertido a JPG para la tarjeta existente. Se vincularon los clips 20 y 30; Poseidón también se vincula al 30.
 - Se conservaron los pasajes bloqueados, claves, textos literales, apéndices, demás personajes, historieta, intro, estilos y servicios de la web. Se sincronizaron los cambios puntuales en los datos y fallbacks del script.
 - Cache busting del script: v43.
+
+## v44 - Actualización de la ficha de Hades
+
+- Se amplió la presentación y el detalle de Hades a partir de su caracterización en el manuscrito del autor, sin revelar acontecimientos, planes concretos ni giros de la historia.
+- Se sustituyó el retrato de rostro por una composición de cuerpo entero, generada a partir de las referencias visuales autorizadas de Hades y el encuadre de Zeus. Se actualizó la URL de la imagen para evitar caché anterior.
+- Se conserva el nombre, categoría, estado, primera aparición y clips relacionados; la ficha mantiene el diseño y el comportamiento de las demás.
+- Se preservan escenas, orden de videos, lecturas bloqueadas, textos literales, introducción, estilos y demás perfiles. Se sincronizó el texto de los dos orígenes de datos.
+- Cache busting del script: v44.

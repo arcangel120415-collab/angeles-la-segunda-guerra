@@ -1495,9 +1495,9 @@ const FALLBACK_PERSONAJES = [
     "categoria": "Olimpo",
     "tipo": "Señor del inframundo",
     "estado": "Revelado",
-    "imagen": "assets/personajes/hades.jpg",
-    "descripcion": "Soberano del inframundo, reservado y calculador.",
-    "detalle": "El mensaje de Poseidón alcanza su reino. Hades no parece sorprendido: la llamada confirma algo que llevaba tiempo preparando. Su presencia revela una fuerza que se mueve desde las sombras.",
+    "imagen": "assets/personajes/hades.jpg?v=44",
+    "descripcion": "Custodio del Averno y estratega de las tinieblas. Su mayor poder nace de comprender aquello que los demás apenas temen.",
+    "detalle": "Hades no gobierna las sombras únicamente por la fuerza. Su mente inquisitiva, paciente y calculadora busca comprender las leyes que sostienen la existencia, incluso aquellas que otros consideran intocables. En él, el conocimiento, la ambición y la oscuridad forman una voluntad capaz de desafiar los límites de la creación.",
     "primeraAparicion": "La llamada a Hades",
     "clips": [
       20,
