@@ -87,3 +87,10 @@ El widget flotante registra interacciones simples en Google Analytics: like_hist
 - El sistema heredado **“La puerta de la palabra”** con clave `PRIMERHIMNO` se mantiene **sin cambios**. Ya incluía en `script.js` un fragmento posterior del Capítulo IX (hasta la invocación de Hades). Debe decidirse en otra tarea si se conserva ese adelanto, se recorta o se migra; **no se alteró aquí para evitar romper un acceso previo**.
 - El clip 29 conserva el título interno **“Subcapítulo 7.7”**, aunque su contenido corresponde al **Capítulo IX** del manuscrito; corregir la numeración en una revisión narrativa autorizada.
 - No se tocaron apéndices, otras lecturas, personajes, historieta, Analytics, formulario, intro ni videos.
+
+## v43 - Clip 30 y ficha Hades
+
+- Se agregó La llamada a Hades (Clip 30, QB5v_yeDBUs) como expansión cinematográfica después de El mensaje al Olimpo (Clip 11), en la lectura y en la galería de videos. El grito de las almas (Clip 29) permanece al final.
+- Se reveló Hades con su retrato original aprobado por el autor, convertido a JPG para la tarjeta existente. Se vincularon los clips 20 y 30; Poseidón también se vincula al 30.
+- Se conservaron los pasajes bloqueados, claves, textos literales, apéndices, demás personajes, historieta, intro, estilos y servicios de la web. Se sincronizaron los cambios puntuales en los datos y fallbacks del script.
+- Cache busting del script: v43.
